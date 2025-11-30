@@ -1,0 +1,31 @@
+<h2>Contacto</h2>
+
+<div class="container">
+
+  <!-- Formulario -->
+  <form class="formulario">
+    <label>
+      Nombre:
+      <input type="text" [(ngModel)]="nombre" name="nombre">
+    </label>
+
+    <label>
+      Ocupación:
+      <input type="text" [(ngModel)]="ocupacion" name="ocupacion">
+    </label>
+
+    <label>
+      Mensaje:
+      <textarea [(ngModel)]="mensaje" name="mensaje"></textarea>
+    </label>
+  </form>
+
+  <!-- Tarjeta en tiempo real -->
+  <div class="tarjeta">
+    <h3>{{ nombre || "Tu nombre aquí" }}</h3>
+    <p><strong>Ocupación:</strong> {{ ocupacion || "Tu ocupación" }}</p>
+    <p><strong>Mensaje:</strong></p>
+    <p>{{ mensaje || "Escribe un mensaje y se mostrará aquí..." }}</p>
+  </div>
+
+</div>

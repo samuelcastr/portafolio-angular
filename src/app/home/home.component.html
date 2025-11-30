@@ -1,0 +1,17 @@
+<div class="home-container">
+
+  <div class="profile-card">
+    <img src="foto_prfil.jpeg" alt="Foto de perfil" class="profile-img">
+
+    <h2>{{ nombre }}</h2>
+    <p class="rol">{{ perfil }}</p>
+
+    <p class="bio">{{ biografia }}</p>
+
+    <h3>Habilidades</h3>
+    <ul>
+      <li *ngFor="let skill of habilidades">{{ skill }}</li>
+    </ul>
+  </div>
+
+</div>

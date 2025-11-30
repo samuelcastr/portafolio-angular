@@ -1,0 +1,46 @@
+/* Barra superior */
+.navbar {
+  width: 100%;
+  background: #1b5e20;
+  padding: 12px 0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Contenedor UL */
+.navbar ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* Links */
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+/* Hover */
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Activo (routerLinkActive) */
+.navbar a.active {
+  background: #4caf50;
+  color: #fff;
+  font-weight: bold;
+  transform: scale(1.05);
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.7);
+}

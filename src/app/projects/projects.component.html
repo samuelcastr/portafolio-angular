@@ -1,0 +1,12 @@
+<h2>Mis Proyectos</h2>
+
+<div class="projects-container">
+  <h2>Projects</h2>
+
+  <div class="card" *ngFor="let p of projects">
+    <h3>{{ p.name }}</h3>
+    <p>{{ p.description }}</p>
+    <a [routerLink]="['/projects', p.id]" class="btn">Ver más</a>
+    <a [href]="p.repo" target="_blank" class="btn btn-repo">Repositorio</a>
+  </div>
+</div>
